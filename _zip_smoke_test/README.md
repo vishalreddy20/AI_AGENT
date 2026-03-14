@@ -1,6 +1,6 @@
-# Smart Academic Query & Doubt Resolution Platform
+# AI_AGENT
 
-A practical AI workflow app for internal education support teams with real LLM integration and optional automation hooks.
+A separate AI workflow project for internal education support teams with real LLM integration and optional automation hooks.
 
 ## What it solves
 

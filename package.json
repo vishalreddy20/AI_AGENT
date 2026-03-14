@@ -1,5 +1,5 @@
 {
-  "name": "smart-academic-query-and-doubt-resolution-platform",
+  "name": "ai-agent",
   "version": "1.0.0",
   "description": "AI-powered academic support workflow with LLM + automation hooks",
   "main": "server.js",
